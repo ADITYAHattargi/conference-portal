@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Schedule – National AI Conference 2025</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: #f4f4f4;
+      margin: 0;
+      padding-top: 72px; /* header space */
+      color: #333;
+    }
+
+    header {
+      position: fixed;
+      top: 0; left: 0; width: 100%;
+      background: rgba(0,0,0,0.75);
+      padding: 12px 40px;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo img {
+      height: 48px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 28px;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li a {
+      color: #fff;
+      font-weight: 500;
+      padding: 8px;
+      text-decoration: none;
+    }
+
+    nav ul li a:hover {
+      color: #ffcc00;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 40px auto 80px;
+      padding: 0 20px;
+    }
+
+    h1, h2 {
+      text-align: center;
+      color: #004080;
+      margin-bottom: 30px;
+    }
+
+    /* Upcoming Meetings Table */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 60px;
+    }
+
+    th, td {
+      border: 1px solid #ccc;
+      padding: 12px 15px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #004080;
+      color: #fff;
+      font-weight: 700;
+    }
+
+    tr:nth-child(even) {
+      background-color: #e9f0fb;
+    }
+
+    /* Video section */
+    .videos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 30px;
+      margin-bottom: 80px;
+    }
+
+    .video-card {
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      padding: 15px;
+    }
+
+    .video-card iframe {
+      width: 100%;
+      height: 180px;
+      border-radius: 6px;
+    }
+
+    .video-card h3 {
+      margin: 12px 0 8px;
+      font-size: 1.1rem;
+      color: #004080;
+    }
+
+    footer {
+      background: #111;
+      color: #aaa;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 480px) {
+      header {
+        padding: 12px 20px;
+      }
+      nav ul {
+        gap: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="CUKLogo.png" alt="CUK Logo" />
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="call-for-papers.html">Call for Papers</a></li>
+        <li><a href="committee.html">Committee</a></li>
+        <li><a href="schedule.html" style="color:#ffcc00;">Schedule</a></li>
+        <li><a href="sessions.html">Sessions</a></li>
+        <li><a href="sponsorship.html">Sponsorship Opportunities</a></li>
+        <li><a href="registration.html">Registration</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Conference Schedule</h1>
+
+    <section data-aos="fade-up">
+      <h2>Upcoming Meetings & Dates</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+            <th>Time</th>
+            <th>Venue</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>July 28, 2025</td>
+            <td>Opening Ceremony & Keynote Speech</td>
+            <td>09:00 AM - 11:00 AM</td>
+            <td>Main Auditorium</td>
+          </tr>
+          <tr>
+            <td>July 28, 2025</td>
+            <td>Workshop on AI Tools</td>
+            <td>11:30 AM - 01:00 PM</td>
+            <td>Lab 3, CSE Department</td>
+          </tr>
+          <tr>
+            <td>July 29, 2025</td>
+            <td>Panel Discussion: AI Ethics</td>
+            <td>10:00 AM - 12:00 PM</td>
+            <td>Conference Hall A</td>
+          </tr>
+          <tr>
+            <td>July 29, 2025</td>
+            <td>Research Paper Presentations</td>
+            <td>01:30 PM - 05:00 PM</td>
+            <td>Lecture Room 2</td>
+          </tr>
+          <tr>
+            <td>July 30, 2025</td>
+            <td>Poster Sessions & Closing Remarks</td>
+            <td>09:30 AM - 12:30 PM</td>
+            <td>Main Auditorium</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section data-aos="fade-up">
+      <h2>Previous Meetings & Seminar Talks</h2>
+      <div class="videos">
+        <div class="video-card">
+          <iframe src="https://www.youtube.com/embed/5MgBikgcWnY" title="Seminar on AI Ethics" allowfullscreen></iframe>
+          <h3>Seminar: AI Ethics and Society (Dec 2024)</h3>
+        </div>
+        <div class="video-card">
+          <iframe src="https://www.youtube.com/embed/aircAruvnKk" title="Deep Learning Workshop" allowfullscreen></iframe>
+          <h3>Workshop: Introduction to Deep Learning (Nov 2024)</h3>
+        </div>
+        <div class="video-card">
+          <iframe src="https://www.youtube.com/embed/z-E3Wlb1GoM" title="Panel Discussion on AI" allowfullscreen></iframe>
+          <h3>Panel Discussion: Future of AI (Oct 2024)</h3>
+        </div>
+        <div class="video-card">
+          <iframe src="https://www.youtube.com/embed/oNp5Z_Vf6DA" title="Research Presentation" allowfullscreen></iframe>
+          <h3>Research Paper Presentation Highlights (Sept 2024)</h3>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Central University of Kashmir - National AI Conference
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sessions – National AI Conference 2025</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: #f4f4f4;
+      margin: 0;
+      padding-top: 72px; /* space for fixed header */
+      color: #333;
+      text-align: center;
+    }
+
+    header {
+      position: fixed;
+      top: 0; left: 0; width: 100%;
+      background: rgba(0,0,0,0.75);
+      padding: 12px 40px;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo img {
+      height: 48px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 28px;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li a {
+      color: #fff;
+      font-weight: 500;
+      padding: 8px;
+      text-decoration: none;
+    }
+
+    nav ul li a:hover {
+      color: #ffcc00;
+    }
+
+    main {
+      max-width: 600px;
+      margin: 40px auto;
+    }
+
+    h1 {
+      color: #004080;
+      margin-bottom: 40px;
+    }
+
+    .session-options {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    .option {
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #004080;
+      cursor: pointer;
+      transition: background-color 0.3s ease, color 0.3s ease;
+      user-select: none;
+      text-decoration: none;
+    }
+
+    .option:hover {
+      background-color: #004080;
+      color: #fff;
+    }
+
+    @media (max-width: 480px) {
+      main {
+        margin: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <img src="CUKLogo.png" alt="CUK Logo" />
+  </div>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="call-for-papers.html">Call for Papers</a></li>
+      <li><a href="committee.html">Committee</a></li>
+      <li><a href="schedule.html">Schedule</a></li>
+      <li><a href="sessions.html" style="color:#ffcc00;">Sessions</a></li>
+      <li><a href="sponsorship.html">Sponsorship Opportunities</a></li>
+      <li><a href="registration.html">Registration</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <h1>Sessions</h1>
+  <div class="session-options">
+    <a href="keynote-session.html" class="option">Keynote Session</a>
+    <a href="workshop.html" class="option">Workshop</a>
+  </div>
+</main>
+
+</body>
+</html>
